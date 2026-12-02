@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="558px" preserveAspectRatio="none" style="width:573px;height:558px;" version="1.1" viewBox="0 0 573 558" width="573px" zoomAndPan="magnify"><defs><filter height="300%" id="fc8n59pptdmur" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--MD5=[b1dffcfdd95842e9eb446a1163cb7a86]
+cluster ATM System--><rect fill="#FFFFFF" filter="url(#fc8n59pptdmur)" height="348" style="stroke: #000000; stroke-width: 1.5;" width="404.5" x="140" y="64.5"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="97" x="293.75" y="79.4951">ATM System</text><ellipse cx="227.663" cy="313.5236" fill="#FEFECE" filter="url(#fc8n59pptdmur)" rx="29.163" ry="14.5236" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="37" x="209.163" y="318.1721">Login</text><ellipse cx="459.7758" cy="380.5552" fill="#FEFECE" filter="url(#fc8n59pptdmur)" rx="68.2758" ry="16.0552" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="102" x="408.7758" y="385.2036">Withdraw Cash</text><ellipse cx="227.6456" cy="379.5291" fill="#FEFECE" filter="url(#fc8n59pptdmur)" rx="70.6456" ry="16.5291" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="108" x="173.6456" y="384.1776">Display Balance</text><ellipse cx="227.466" cy="248.4932" fill="#FEFECE" filter="url(#fc8n59pptdmur)" rx="62.966" ry="14.9932" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="88" x="183.466" y="253.1416">Print Receipt</text><ellipse cx="227.3339" cy="183.5668" fill="#FEFECE" filter="url(#fc8n59pptdmur)" rx="63.3339" ry="15.0668" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="89" x="182.8339" y="188.2152">Start Up ATM</text><ellipse cx="227.4465" cy="116.6893" fill="#FEFECE" filter="url(#fc8n59pptdmur)" rx="71.4465" ry="16.6893" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="110" x="172.4465" y="121.3377">Shut Down ATM</text><!--MD5=[ae78ca0dd1f49bdd788e5556d70823ac]
+entity Customer--><ellipse cx="51" cy="348.5" fill="#FEFECE" filter="url(#fc8n59pptdmur)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M51,356.5 L51,383.5 M38,364.5 L64,364.5 M51,383.5 L38,398.5 M51,383.5 L64,398.5 " fill="none" filter="url(#fc8n59pptdmur)" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="68" x="17" y="416.9951">Customer</text><!--MD5=[2571bb1592dc874a255a7701a0171bbf]
+entity Operator--><ellipse cx="51" cy="119.5" fill="#FEFECE" filter="url(#fc8n59pptdmur)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M51,127.5 L51,154.5 M38,135.5 L64,135.5 M51,154.5 L38,169.5 M51,154.5 L64,169.5 " fill="none" filter="url(#fc8n59pptdmur)" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="61" x="20.5" y="187.9951">Operator</text><!--MD5=[a3d73cf3e512229a1a4139e43a9dbb3e]
+entity Bank--><ellipse cx="51" cy="476.5" fill="#FEFECE" filter="url(#fc8n59pptdmur)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M51,484.5 L51,511.5 M38,492.5 L64,492.5 M51,511.5 L38,526.5 M51,511.5 L64,526.5 " fill="none" filter="url(#fc8n59pptdmur)" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="90" x="6" y="544.9951">Bank System</text><path d="M359,8.5 L359,48.7656 L561,48.7656 L561,18.5 L551,8.5 L359,8.5 " fill="#FBFB77" filter="url(#fc8n59pptdmur)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M551,8.5 L551,18.5 L561,18.5 L551,8.5 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="64" x="365" y="25.5669">Condition:</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="181" x="365" y="40.6997">customer requests a receipt</text><!--MD5=[fc5d6981b9c3cca7ce70b748c71bb463]
+link Customer to Login--><path d="M85.25,364.71 C99.54,358.52 116.49,351.41 132,345.5 C155.79,336.43 183.42,327.23 202.63,321.03 " fill="none" id="Customer-Login" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[4e084e570ffb9f6b0906ee58b1391af1]
+link Customer to Balance--><path d="M85.23,379.5 C105.5,379.5 132.19,379.5 156.9,379.5 " fill="none" id="Customer-Balance" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[9216ef5424961d5788504a903b39840d]
+link Customer to Withdraw--><path d="M85.29,397.19 C99.3,403.69 116.03,410.25 132,413.5 C232.64,434 353.42,409.36 416.26,392.92 " fill="none" id="Customer-Withdraw" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[5085bf36e5f34423d677b8ae58ce20e2]
+link Operator to Start--><path d="M81.6,156.1 C107.76,161.04 146.43,168.36 177.24,174.18 " fill="none" id="Operator-Start" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[f01392c6afe836ad5f55e582f9c7e6f1]
+link Operator to Stop--><path d="M81.6,144.73 C106.4,139.9 142.44,132.88 172.37,127.05 " fill="none" id="Operator-Stop" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[fc5ae0a124bdc06f0bb66ef6c41d3f9c]
+link Bank to Balance--><path d="M96.03,475.2 C130.77,449.72 177.72,415.28 204.8,395.42 " fill="none" id="Bank-Balance" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[86c10fdeb0f503bfad7a0c88fa0341a7]
+link Bank to Withdraw--><path d="M96.33,493.67 C175.75,468.88 341.18,417.27 418.07,393.27 " fill="none" id="Bank-Withdraw" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[d3e1799086c9964f1204959070877f28]
+link Receipt to Withdraw--><path d="M258.73,261.71 C271.34,267.47 286.04,274.49 299,281.5 C347.06,307.5 400.62,341.79 431.98,362.44 " fill="none" id="Receipt-&gt;Withdraw" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="436.44,365.38,431.1176,357.0931,432.2622,362.633,426.7224,363.7776,436.44,365.38" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[ac5f59e91034b2b0893102dc615a6405]
+link Receipt to GMN20--><path d="M266.37,236.59 C277.94,231.53 289.97,224.63 299,215.5 C344.31,169.68 315.2,130.77 359,83.5 C372.53,68.89 390.85,57.28 408.11,48.56 " fill="none" id="Receipt-GMN20" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><!--MD5=[53b7c98c89754043f268c7e3e51e669c]
+@startuml
+left to right direction
+
+actor Customer
+actor Operator
+actor "Bank System" as Bank
+
+rectangle "ATM System"{
+    usecase "Login"
+    usecase "Withdraw Cash" as Withdraw
+    usecase "Display Balance" as Balance
+    usecase "Print Receipt" as Receipt
+    usecase "Start Up ATM" as Start
+    usecase "Shut Down ATM" as Stop
+}
+
+Customer - - Login
+Customer - - Balance
+Customer - - Withdraw
+
+Operator - -Start
+Operator - - Stop
+
+Bank - - Balance
+Bank - - Withdraw
+
+Receipt ..> Withdraw <<extend>>
+
+note right of Receipt
+    Condition:
+    customer requests a receipt
+end note
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 10:22:07 GMT 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.12.1+1-1-24.04.4-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

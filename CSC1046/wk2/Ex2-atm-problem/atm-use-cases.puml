@@ -1,0 +1,33 @@
+@startuml
+left to right direction
+
+actor Customer
+actor Operator
+actor "Bank System" as Bank
+
+rectangle "ATM System"{
+    usecase "Login"
+    usecase "Withdraw Cash" as Withdraw
+    usecase "Display Balance" as Balance
+    usecase "Print Receipt" as Receipt
+    usecase "Start Up ATM" as Start
+    usecase "Shut Down ATM" as Stop
+}
+
+Customer -- Login
+Customer -- Balance
+Customer -- Withdraw
+
+Operator --Start
+Operator -- Stop
+
+Bank -- Balance
+Bank -- Withdraw
+
+Receipt ..> Withdraw <<extend>>
+
+note right of Receipt
+    Condition:
+    customer requests a receipt
+end note
+@enduml

@@ -1,10 +1,10 @@
 
 
--- LIST COMPREHENSION 
+                        -- LIST COMPREHENSION 
 
 -- List comprehendsions : creating a new list from an existing list
 
--- syntax :
+-- syntax 
     -- [output | variable <- list, condition1, condition2, ...]
 
 
@@ -57,4 +57,3 @@ makePairs letters numbers = [(x,y) | x <- letters, y <- numbers]
 
 
 
--- TUPLES AND TRIPLES
